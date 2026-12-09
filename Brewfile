@@ -1,0 +1,5 @@
+cask "ghostty"
+cask "visual-studio-code"
+brew "neovim"
+brew "starship"
+brew "bat"

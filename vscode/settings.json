@@ -1,0 +1,11 @@
+{
+    "workbench.colorTheme": "Dark Future Marathon",
+    "workbench.iconTheme": "symbols",
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "yaml": false
+    },
+}
