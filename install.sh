@@ -20,8 +20,10 @@ link() { # src dest
 
 link "$REPO/ghostty/config"           "$HOME/.config/ghostty/config"
 link "$REPO/ghostty/themes/marathon"  "$HOME/.config/ghostty/themes/marathon"
+link "$REPO/ghostty/themes/marathon-light" "$HOME/.config/ghostty/themes/marathon-light"
 link "$REPO/nvim"                     "$HOME/.config/nvim"
 link "$REPO/starship/starship.toml"   "$HOME/.config/starship.toml"
+link "$REPO/starship/starship-light.toml" "$HOME/.config/starship-light.toml"
 link "$REPO/vscode/settings.json"     "$VSCODE_USER/settings.json"
 
 if command -v code >/dev/null; then

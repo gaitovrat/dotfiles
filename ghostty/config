@@ -1,4 +1,4 @@
-theme = marathon
+theme = dark:marathon,light:marathon-light
 font-family = JetBrains Mono
 font-size = 14
 window-padding-x = 10

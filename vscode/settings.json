@@ -1,5 +1,7 @@
 {
-    "workbench.colorTheme": "Dark Future Marathon",
+    "window.autoDetectColorScheme": true,
+    "workbench.preferredDarkColorTheme": "Dark Future Marathon",
+    "workbench.preferredLightColorTheme": "Default Light Modern",
     "workbench.iconTheme": "symbols",
     "github.copilot.enable": {
         "*": false,

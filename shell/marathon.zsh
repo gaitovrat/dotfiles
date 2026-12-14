@@ -1,4 +1,14 @@
-# Marathon theme: prompt, ls and bat colors. Source from ~/.zshrc.
+# Marathon theme (dark/light follows macOS appearance): prompt, ls and bat colors. Source from ~/.zshrc.
+_marathon_starship() {
+  if [[ "$(defaults read -g AppleInterfaceStyle 2>/dev/null)" == "Dark" ]]; then
+    export STARSHIP_CONFIG="$HOME/.config/starship.toml"
+  else
+    export STARSHIP_CONFIG="$HOME/.config/starship-light.toml"
+  fi
+}
+autoload -Uz add-zsh-hook
+add-zsh-hook precmd _marathon_starship
+_marathon_starship
 eval "$(starship init zsh)"
 export CLICOLOR=1
 export LSCOLORS="GxfxCxdxexegedabagacad"

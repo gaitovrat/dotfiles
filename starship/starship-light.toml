@@ -1,0 +1,47 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+command_timeout = 800
+
+format = """
+$directory$git_branch$git_status$terraform$python$nodejs$java$cmd_duration
+$character"""
+
+[directory]
+style = "bold #00829a"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[git_branch]
+format = "[ $branch]($style) "
+style = "bold #c0239f"
+
+[git_status]
+format = "([$all_status$ahead_behind]($style)) "
+style = "#b07800"
+
+[terraform]
+format = "[tf $workspace]($style) "
+style = "#c0239f"
+
+[python]
+format = "([py $virtualenv]($style) )"
+style = "#00829a"
+
+[nodejs]
+format = "[node $version]($style) "
+style = "#4d7a00"
+
+[java]
+format = "[java $version]($style) "
+style = "#b07800"
+
+[cmd_duration]
+min_time = 2000
+format = "[$duration]($style) "
+style = "#7a868c"
+
+[character]
+success_symbol = "[❯](bold #4d7a00)"
+error_symbol = "[❯](bold #d6104f)"
+vimcmd_symbol = "[❮](bold #00829a)"
