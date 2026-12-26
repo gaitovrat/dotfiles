@@ -1,0 +1,50 @@
+{
+    "schemes": [
+        {
+            "name": "Marathon",
+            "background": "#0b0f12",
+            "foreground": "#e6edf0",
+            "cursorColor": "#c2fe0b",
+            "selectionBackground": "#3a2fb8",
+            "black": "#1a2024",
+            "red": "#ff2a6d",
+            "green": "#c2fe0b",
+            "yellow": "#ffb000",
+            "blue": "#4d7cff",
+            "purple": "#ff4fd8",
+            "cyan": "#00e5ff",
+            "white": "#cfd8dc",
+            "brightBlack": "#4a565c",
+            "brightRed": "#ff5c8f",
+            "brightGreen": "#d7ff4d",
+            "brightYellow": "#ffc94d",
+            "brightBlue": "#7a9bff",
+            "brightPurple": "#ff85e6",
+            "brightCyan": "#5cf0ff",
+            "brightWhite": "#ffffff"
+        },
+        {
+            "name": "Marathon Light",
+            "background": "#f6f8f9",
+            "foreground": "#1a2024",
+            "cursorColor": "#1a2024",
+            "selectionBackground": "#c9d3ff",
+            "black": "#1a2024",
+            "red": "#d6104f",
+            "green": "#4d7a00",
+            "yellow": "#b07800",
+            "blue": "#2a55d6",
+            "purple": "#c0239f",
+            "cyan": "#00829a",
+            "white": "#cfd8dc",
+            "brightBlack": "#4a565c",
+            "brightRed": "#e8346b",
+            "brightGreen": "#68a000",
+            "brightYellow": "#c99000",
+            "brightBlue": "#4d7cff",
+            "brightPurple": "#d94fb8",
+            "brightCyan": "#0099b3",
+            "brightWhite": "#ffffff"
+        }
+    ]
+}
